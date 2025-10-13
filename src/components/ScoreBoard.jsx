@@ -1,4 +1,4 @@
-export default function ScoreBoard() {
+function ScoreBoard() {
   return (
     <div className="score-section">
       <p>Score: 0</p>
@@ -6,3 +6,5 @@ export default function ScoreBoard() {
     </div>
   );
 }
+
+export default ScoreBoard;
