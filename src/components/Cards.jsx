@@ -1,6 +1,6 @@
 import "../styles/cards.css";
 
-function Cards({ pokemonData }) {
+function Cards({ pokemonData, handleClick }) {
   return (
     <div className="cards-container">
       {pokemonData.map((item) => {
@@ -12,6 +12,7 @@ function Cards({ pokemonData }) {
         return (
           <div
             key={name}
+            onClick={() => handleClick(name)}
             className="card bubblegum-sans-regular"
           >
             <img

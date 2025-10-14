@@ -1,11 +1,11 @@
 import ScoreBoard from "./ScoreBoard";
 import "../styles/header.css";
 
-function Header() {
+function Header({ score, bestScore }) {
   return (
     <header>
       <h1 className="game-title bubblegum-sans-regular">Memory Game</h1>
-      <ScoreBoard />
+      <ScoreBoard score={score} bestScore={bestScore} />
     </header>
   );
 }
