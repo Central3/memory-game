@@ -1,15 +1,30 @@
 import "../styles/cards.css";
 
-export default function Cards() {
+function Cards({ pokemonData }) {
   return (
     <div className="cards-container">
-      {Array.from({ length: 12 }).map((item, index) => {
+      {pokemonData.map((item) => {
+        const {
+          name,
+          sprites: { front_default },
+        } = item;
+
         return (
-          <div key={index} className="card">
-            Card {index + 1}
+          <div
+            key={name}
+            className="card bubblegum-sans-regular"
+          >
+            <img
+              className="poke_img"
+              src={front_default}
+              alt="pokemon character"
+            />
+            {name}
           </div>
         );
       })}
     </div>
   );
 }
+
+export default Cards;

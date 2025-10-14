@@ -16,7 +16,7 @@ function App() {
   return (
     <div className="main baloo-2">
       <Header />
-      <Cards />
+      <Cards pokemonData={pokemonData} />
     </div>
   );
 }
