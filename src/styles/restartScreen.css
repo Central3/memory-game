@@ -1,0 +1,25 @@
+.restart-card {
+  position: absolute;
+  background-color: aqua;
+  top: 50vh;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 16px 32px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 8px;
+  color: #0d3b66;
+  background-color: #f4d35e;
+  font-size: 1.5rem;
+}
+
+.restart-btn {
+  border-radius: 8px;
+  border: none;
+}
+
+.restart-btn:hover {
+  cursor: pointer;
+}
